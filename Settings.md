@@ -53,6 +53,6 @@ Keys and values are simply written without being enclosed in quotes, double quot
   This is checked against the compile-time symbol in the binary and remote value on GitHub to give update notifications.
 * `check_updates` (bool; default: true)
 
-  When set to `true`, jftui fetches the URL https://github.com/Aanok/jftui/releases/latest reading the `Location` header field without following the redirect) to check if there is an update available in the repository.
+  When set to `true`, jftui fetches the URL https://github.com/Aanok/jftui/releases/latest (reading the `Location` header field without following the redirect) to check if there is an update available in the repository.
 
   Set to `false` to disable this for maximum tinfoil hat.
