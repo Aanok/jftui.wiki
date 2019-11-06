@@ -15,7 +15,7 @@ No whitespace is allowed except for the trailing newline character.
 
 No comments are allowed.
 
-Values are simply written without being enclosed in quotes, double quotes, back ticks or other delimiters.
+Keys and values are simply written without being enclosed in quotes, double quotes, back ticks or other delimiters.
 
 ## Fields
 * `server` (string)
@@ -44,7 +44,7 @@ Values are simply written without being enclosed in quotes, double quotes, back 
 
   `device` (string; default `PC`)
 
-  The above populate the `x-emby-authorization` header field on login request, determining how your jftui session will be known to the server and shown in the Devices tab on your dashboard.
+  The above populate the `x-emby-authorization` header field on login requests, determining how your jftui session will be known to the server and shown in the Devices tab on your dashboard.
 
   Of course, it has no effect to change these until your next login.
 
@@ -54,4 +54,5 @@ Values are simply written without being enclosed in quotes, double quotes, back 
 * `check_updates` (bool; default: true)
 
   When set to `true`, jftui fetches the URL [https://github.com/Aanok/jftui/releases/latest] (reading the `Location` header field without following the redirect) to check if there is an update available in the repository.
+
   Set to `false` to disable this for maximum tinfoil hat.
