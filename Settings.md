@@ -1,0 +1,57 @@
+## Location
+The jftui settings file is located at `${XDG_CONFIG_HOME}/jftui/settings`.
+
+As per freedesktop.org [specification](https://specifications.freedesktop.org/basedir-spec/latest/ar01s03.html), `${HOME}/.config` is used as default if `${XDG_CONFIG_HOME}` isn't set in the environment.
+
+## Syntax
+Each line of the file must be formatted as per the template
+```
+key=value
+```
+
+No whitespace is allowed except for the trailing newline character.
+
+(this may change in the future but for now has the advantage of being shell variable assignment syntax, i.e. good for grabbing a valid token in scripts via `source`)
+
+No comments are allowed.
+
+Values are simply written without being enclosed in quotes, double quotes, back ticks or other delimiters.
+
+## Fields
+* `server` (string)
+
+  The full URL of the Jellyfin server to connect to.
+
+* `token` (string)
+
+  The current session authentication token.
+
+* `userid` (string)
+
+  The UserId for the account logged in with the token.
+
+* `ssl_verifyhost` (bool; default: true)
+
+  When set to `true`, libcurl will refuse to connect to your server when its SSL certificate reports a Common Name field or Subject Alternate Name field that doesn't match the URL.
+
+  Set to `false` to disable this check entirely, which can be useful if you're accessing Jellyfin through a reverse proxy but still serving its default, built-in certificate.
+
+  Internally, this maps to [CURLOPT_SSL_VERIFYHOST](https://curl.haxx.se/libcurl/c/CURLOPT_SSL_VERIFYHOST.html).
+
+* `client` (string; default `jftui`)
+
+  `deviceid` (string; default `gethostname()` or `Linux` as fallback)
+
+  `device` (string; default `PC`)
+
+  The above populate the `x-emby-authorization` header field on login request, determining how your jftui session will be known to the server and shown in the Devices tab on your dashboard.
+
+  Of course, it has no effect to change these until your next login.
+
+* `version` (string)
+
+  This is checked against the compile-time symbol in the binary and remote value on GitHub to give update notifications.
+* `check_updates` (bool; default: true)
+
+  When set to `true`, jftui fetches the URL [https://github.com/Aanok/jftui/releases/latest] (reading the `Location` header field without following the redirect) to check if there is an update available in the repository.
+  Set to `false` to disable this for maximum tinfoil hat.
