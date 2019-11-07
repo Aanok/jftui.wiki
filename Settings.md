@@ -40,9 +40,9 @@ Keys and values are simply written without being enclosed in quotes, double quot
 
 * `client` (string; default `jftui`)
 
-  `deviceid` (string; default `gethostname()` or `Linux` as fallback)
+  `device` (string; max length: 31; default `gethostname()` or `Linux-PC` as fallback)
 
-  `device` (string; default `PC`)
+  `deviceid` (string; max length: 7)
 
   The above populate the `x-emby-authorization` header field on login requests, determining how your jftui session will be known to the server and shown in the Devices tab on your dashboard.
 
