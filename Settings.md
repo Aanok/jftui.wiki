@@ -9,9 +9,9 @@ Each line of the file must be formatted as per the template
 key=value
 ```
 
-No whitespace is allowed except for the trailing newline character.
+No whitespace is allowed between these three tokens except for the trailing newline character.
 
-(this may change in the future but for now has the advantage of being shell variable assignment syntax, i.e. good for grabbing a valid token in scripts via `source`)
+(this may change in the future but for now has the advantage of being shell variable assignment syntax, i.e. good for grabbing a valid token in scripts via `source`... unless `value` contains whitespace :) )
 
 No comments are allowed.
 
