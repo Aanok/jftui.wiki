@@ -1,5 +1,6 @@
 # Playlist
-### `script-message jftui-playlist-next` , `script-message jftui-playlist-prev`
+### `script-message jftui-playlist-next`
+### `script-message jftui-playlist-prev`
 
   The usual commands `playlist-next` and `playlist-prev` have no effect, as jftui uses a custom playlist format presenting files one at a time to mpv. Use the above commands instead to have the equivalent effect.
 
