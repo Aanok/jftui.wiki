@@ -9,7 +9,7 @@
 
 ### `script-message jftui-playlist-print`
 
-  This causes jftui to print to stdout the contents of its playback playlist, highlighting the item currently being reproduced.
+  This causes jftui to print the contents of its playback playlist to stdout and to the OSD (if present), highlighting the item currently being reproduced.
 
 
 ### `options/loop-playlist`
