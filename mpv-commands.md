@@ -11,7 +11,7 @@
 
   This causes jftui to print the contents of its playback playlist to stdout and to the OSD (if present), highlighting the item currently being reproduced.
 
-  The `osd-duration` property governs how long a message is displayed on the OSD. The default value is fairly low and you may want to increase it.
+  (tip: the `osd-duration` property governs how long a message is displayed on the OSD. The default value is fairly low and you may want to increase it)
 
 
 ### `options/loop-playlist`
