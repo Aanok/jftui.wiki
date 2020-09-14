@@ -56,3 +56,9 @@ Keys and values are simply written without being enclosed in quotes, double quot
   When set to `true`, jftui fetches the URL https://github.com/Aanok/jftui/releases/latest (reading the `Location` header field without following the redirect) to check if there is an update available in the repository.
 
   Set to `false` to disable this for maximum tinfoil hat.
+
+* `mpv_profile` (string; optional)
+
+  When specified, the mpv core will be instructed to load a corresponding profile listed in `mpv.conf`.
+
+  Being optional, this option needs to be written entirely by hand.
