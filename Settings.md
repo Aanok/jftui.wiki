@@ -18,19 +18,19 @@ No comments are allowed.
 Keys and values are simply written without being enclosed in quotes, double quotes, back ticks or other delimiters.
 
 ## Fields
-* `server` (string)
+### `server` (string)
 
   The full URL of the Jellyfin server to connect to.
 
-* `token` (string)
+### `token` (string)
 
   The current session authentication token.
 
-* `userid` (string)
+### `userid` (string)
 
   The UserId for the account logged in with the token.
 
-* `ssl_verifyhost` (bool; default: true)
+### `ssl_verifyhost` (bool; default: true)
 
   When set to `true`, libcurl will refuse to connect to your server when its SSL certificate reports a Common Name field or Subject Alternate Name field that doesn't match the URL.
 
@@ -38,7 +38,7 @@ Keys and values are simply written without being enclosed in quotes, double quot
 
   Internally, this maps to [CURLOPT_SSL_VERIFYHOST](https://curl.haxx.se/libcurl/c/CURLOPT_SSL_VERIFYHOST.html).
 
-* `client` (string; default `jftui`)
+### `client` (string; default `jftui`)
 
   `device` (string; max length: 31; default `gethostname()` or `Linux-PC` as fallback)
 
@@ -48,16 +48,16 @@ Keys and values are simply written without being enclosed in quotes, double quot
 
   Of course, it has no effect to change these until your next login.
 
-* `version` (string)
+### `version` (string)
 
   This is checked against the compile-time symbol in the binary and remote value on GitHub to give update notifications.
-* `check_updates` (bool; default: true)
+### `check_updates` (bool; default: true)
 
   When set to `true`, jftui fetches the URL https://github.com/Aanok/jftui/releases/latest (reading the `Location` header field without following the redirect) to check if there is an update available in the repository.
 
   Set to `false` to disable this for maximum tinfoil hat.
 
-* `mpv_profile` (string; optional)
+### `mpv_profile` (string; optional)
 
   When specified, the mpv core will be instructed to load a corresponding profile listed in `mpv.conf`.
 
