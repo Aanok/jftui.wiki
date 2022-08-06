@@ -62,3 +62,16 @@ Keys and values are simply written without being enclosed in quotes, double quot
   When specified, the mpv core will be instructed to load a corresponding profile listed in `mpv.conf`.
 
   Being optional, this option needs to be written entirely by hand.
+
+### `try_local_files` (string; default: `no`)
+
+  This option instructs jftui whether to try and read the files backing media entries on Jellyfin directly from the local filesystem, when possible. 
+
+  In case the files result unreachable by the client (e.g. because of permissions), jftui will fall back on requesting media streams from the server over the network.
+
+  The option has three possible values:
+  - `no`: always go through network (old behaviour);
+  - `force`: always try the local filesystem first;
+  - `yes`: try the local filesystem only if the user-provided server
+  address is "localhost", "127.0.0.1" or "[::1]".
+  
